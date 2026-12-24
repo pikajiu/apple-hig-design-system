@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "status": "illustrative-project-starter",
+    "notAppleOfficial": true,
+    "note": "Use platform system fonts and scalable text styles where possible; validate actual metrics per platform."
+  },
+  "fontFamily": { "platformDefault": "system" },
+  "textStyles": {
+    "largeTitle": { "size": 34, "weight": "regular", "lineHeight": 41 },
+    "title1": { "size": 28, "weight": "regular", "lineHeight": 34 },
+    "title2": { "size": 22, "weight": "regular", "lineHeight": 28 },
+    "title3": { "size": 20, "weight": "regular", "lineHeight": 25 },
+    "headline": { "size": 17, "weight": "semibold", "lineHeight": 22 },
+    "body": { "size": 17, "weight": "regular", "lineHeight": 22 },
+    "callout": { "size": 16, "weight": "regular", "lineHeight": 21 },
+    "subheadline": { "size": 15, "weight": "regular", "lineHeight": 20 },
+    "footnote": { "size": 13, "weight": "regular", "lineHeight": 18 },
+    "caption1": { "size": 12, "weight": "regular", "lineHeight": 16 },
+    "caption2": { "size": 11, "weight": "regular", "lineHeight": 13 }
+  }
+}
